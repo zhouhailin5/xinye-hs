@@ -115,14 +115,14 @@ section{padding:78px 0}
 
 /* ---------- 校园风貌 ---------- */
 .gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:200px 200px;gap:14px}
-.g{border-radius:2px;position:relative;overflow:hidden;background:var(--photo) center/cover no-repeat;transition:.5s}
+.g{border-radius:2px;position:relative;overflow:hidden;background:#dcdcdc center/cover no-repeat;transition:.5s}
 .g:hover{transform:scale(1.015);filter:brightness(1.06)}
 .g::after{content:attr(data-cap);position:absolute;left:0;bottom:0;padding:22px 20px 14px;width:100%;color:#fff;font-size:14px;letter-spacing:3px;background:linear-gradient(transparent,rgba(0,0,0,.65));font-family:var(--serif)}
-.g1{grid-row:1/3;background-position:50% 30%}
-.g2{background-position:18% 60%}
-.g3{background-position:82% 55%}
-.g4{background-position:40% 80%}
-.g5{background-position:66% 70%}
+.g1{grid-row:1/3;background-image:url(assets/gallery/g1.jpg);background-position:62% 45%}
+.g2{background-image:url(assets/gallery/g2.jpg);background-position:center 40%}
+.g3{background-image:url(assets/gallery/g3.jpg);background-position:center 45%}
+.g4{background-image:url(assets/gallery/g4.jpg);background-position:center 50%}
+.g5{background-image:url(assets/gallery/g5.jpg);background-position:center 50%}
 
 /* ---------- 页脚 ---------- */
 footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
@@ -162,7 +162,10 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
   nav ul{position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--line);display:none;box-shadow:0 20px 30px -24px rgba(0,0,0,.5)}
   nav ul.open{display:flex}
   nav li{padding:12px 0;border-bottom:1px dashed var(--line)}
-  .menu-btn{display:block}
+  .menu-btn{display:block;flex:none}
+  .brand{min-width:0;gap:10px}
+  .brand h1{font-size:17px;letter-spacing:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .seal{width:42px;height:42px}
   .brand p{display:none}
   .vstrip{display:none}
   .hero{min-height:64vh}
@@ -337,11 +340,11 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
       <h3>校园风貌</h3>
     </div>
     <div class="gallery reveal">
-      <div class="g g1" data-cap="教学主楼"></div>
-      <div class="g g2" data-cap="广场一角"></div>
-      <div class="g g3" data-cap="绿荫校道"></div>
-      <div class="g g4" data-cap="晨光中的校园"></div>
-      <div class="g g5" data-cap="运动场"></div>
+      <div class="g g1" data-cap="一高人会飞"></div>
+      <div class="g g2" data-cap="25届百日誓师"></div>
+      <div class="g g3" data-cap="体育课"></div>
+      <div class="g g4" data-cap="寝室环境"></div>
+      <div class="g g5" data-cap="操场一角"></div>
     </div>
   </div>
 </section>
