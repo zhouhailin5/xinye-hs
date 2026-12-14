@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>新野县第一高级中学 · 以人为本 和谐发展</title>
-<meta name="description" content="新野县第一高级中学 —— 以人为本，和谐发展。">
+<title>新野县第一高级中学 · 育人为本 和谐发展</title>
+<meta name="description" content="新野县第一高级中学 —— 育人为本，和谐发展。">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <meta property="og:title" content="新野县第一高级中学">
-<meta property="og:description" content="以人为本 · 和谐发展">
+<meta property="og:description" content="育人为本 · 和谐发展">
 <meta property="og:image" content="https://www.xn--4gq509cch5arth.xyz/assets/logo.png">
 <style>
 :root{
@@ -115,6 +115,16 @@ section{padding:78px 0}
 .row .tt{font-size:16.5px}
 .row .go{color:#b8b2a8;font-size:13px;letter-spacing:1px}
 
+/* ---------- 办学成果 ---------- */
+.milestones{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);margin-bottom:54px}
+.milestones>div{padding:30px 20px;text-align:center}
+.milestones>div+div{border-left:1px solid var(--line)}
+.milestones b{display:block;font-family:var(--serif);font-size:clamp(26px,3.2vw,38px);color:var(--red);letter-spacing:1px;line-height:1.2}
+.milestones b small{font-size:14px;margin-left:3px;letter-spacing:1px}
+.milestones span{display:block;margin-top:8px;font-size:12.5px;color:var(--gray);letter-spacing:1px;line-height:1.6;padding:0 6px}
+.honor .row .dt small{display:inline;margin-left:2px;letter-spacing:0}
+.honor-list h5{font-family:var(--serif);font-size:19px;letter-spacing:2px;font-weight:600;margin-bottom:6px;padding-left:14px;border-left:3px solid var(--red)}
+
 /* ---------- 校园风貌 ---------- */
 .gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:200px 200px;gap:14px}
 .g{border-radius:2px;position:relative;overflow:hidden;background:#dcdcdc center/cover no-repeat;transition:.5s}
@@ -150,6 +160,9 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
   .gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}
   .g1{grid-row:1/2;grid-column:1/3}
   .stats .container{grid-template-columns:1fr 1fr;gap:30px 0}
+  .milestones{grid-template-columns:1fr 1fr}
+  .milestones>div:nth-child(3){border-left:0}
+  .milestones>div:nth-child(n+3){border-top:1px solid var(--line)}
   .stat:nth-child(3){border-left:0}
   .f-top{grid-template-columns:1fr;gap:30px}
 }
@@ -203,7 +216,7 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
         <li><a href="#top">首页</a></li>
         <li><a href="#about">学校概况</a></li>
         <li><a href="#news">新闻动态</a></li>
-        <li><a href="#notice">通知公告</a></li>
+        <li><a href="#honor">办学成果</a></li>
         <li><a href="#campus">校园风貌</a></li>
         <li><a href="#contact">联系我们</a></li>
       </ul>
@@ -216,7 +229,7 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
   <span class="vstrip l">厚德载物</span>
   <span class="vstrip r">自强不息</span>
   <div class="container hero-inner">
-    <div class="eyebrow">以人为本 · 和谐发展</div>
+    <div class="eyebrow">育人为本 · 和谐发展</div>
     <h2>新 野 一 高</h2>
     <div class="en">Xinye No.1 Senior High School</div>
     <div class="slogan">
@@ -260,10 +273,10 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
 <!-- 数据条 -->
 <section class="stats">
   <div class="container">
-    <div class="stat"><b>3,000<small style="font-size:16px">+</small></b><span>在校学生</span></div>
-    <div class="stat"><b>200<small style="font-size:16px">+</small></b><span>专任教师</span></div>
-    <div class="stat"><b>60<small style="font-size:16px">+</small></b><span>教学班级</span></div>
-    <div class="stat"><b>200<small style="font-size:16px">亩</small></b><span>校园占地</span></div>
+    <div class="stat"><b>201<small style="font-size:16px">人</small></b><span>专任教师</span></div>
+    <div class="stat"><b>302<small style="font-size:16px">人</small></b><span>教职工</span></div>
+    <div class="stat"><b>19.9<small style="font-size:16px">万㎡</small></b><span>校园占地</span></div>
+    <div class="stat"><b>8.5<small style="font-size:16px">万㎡</small></b><span>设计建筑面积</span></div>
   </div>
 </section>
 
@@ -278,62 +291,81 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
       <article class="card reveal">
         <div class="thumb"></div>
         <div class="bd">
-          <div class="tag">校园要闻</div>
-          <h5>我校举行2026年秋季开学典礼</h5>
-          <p>全体师生齐聚教学楼前广场，在庄严的升旗仪式中开启新学年。校长在致辞中寄语同学们脚踏实地、心怀远方。</p>
-          <time>2026-09-01</time>
+          <div class="tag">办学成果</div>
+          <h5>2011年高考一本过线228人</h5>
+          <p>2010年一本过线200余人，2011年增至228人。自1978年恢复重建以来，学校已为高等院校输送上万名优秀学生。</p>
+          <time>2011-06</time>
         </div>
       </article>
       <article class="card reveal">
         <div class="thumb"></div>
         <div class="bd">
-          <div class="tag">教学教研</div>
-          <h5>市级教学视导组莅临我校调研</h5>
-          <p>视导组深入课堂听课评课，对我校集体备课、分层作业设计等工作给予肯定，并就课堂提质提出具体建议。</p>
-          <time>2026-11-18</time>
+          <div class="tag">校园建设</div>
+          <h5>县城东郊新校区落成启用</h5>
+          <p>校区占地19.9万平方米、设计建筑面积8.5万平方米，投资近亿元。行政办公楼、科技楼、实验楼、公寓楼群与塑胶运动场同步建成。</p>
+          <time>2007-08</time>
         </div>
       </article>
       <article class="card reveal">
         <div class="thumb"></div>
         <div class="bd">
-          <div class="tag">德育活动</div>
-          <h5>第十八届校园文化艺术节圆满落幕</h5>
-          <p>为期一周的艺术节涵盖合唱、书画、社团展演等十余项活动，充分展示了同学们的综合素养与青春风采。</p>
-          <time>2026-12-06</time>
+          <div class="tag">办学历程</div>
+          <h5>晋升河南省示范性普通高中</h5>
+          <p>教育教学质量持续稳定提高，学校被评定为河南省示范性普通高中；此前于世纪之交被评为南阳市示范性高中。</p>
+          <time>2007-02</time>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 通知公告 -->
-<section id="notice" class="notice">
+<!-- 办学成果与荣誉 -->
+<section id="honor" class="notice honor">
   <div class="container">
     <div class="sec-head reveal">
-      <i>NOTICE</i>
-      <h3>通知公告</h3>
+      <i>ACHIEVEMENTS &amp; HONORS</i>
+      <h3>办学成果</h3>
     </div>
-    <div class="grid reveal">
-      <a class="row" href="#">
-        <div class="dt">12-12<small>2026</small></div>
-        <div class="tt">关于2027年元旦放假安排的通知</div>
-        <div class="go">查看详情 →</div>
-      </a>
-      <a class="row" href="#">
-        <div class="dt">12-08<small>2026</small></div>
-        <div class="tt">高三年级第二次模拟考试考务安排</div>
-        <div class="go">查看详情 →</div>
-      </a>
-      <a class="row" href="#">
-        <div class="dt">12-03<small>2026</small></div>
-        <div class="tt">2026—2027学年寒假家校共育倡议书</div>
-        <div class="go">查看详情 →</div>
-      </a>
-      <a class="row" href="#">
-        <div class="dt">11-26<small>2026</small></div>
-        <div class="tt">校园安全隐患排查整改情况公示</div>
-        <div class="go">查看详情 →</div>
-      </a>
+    <div class="milestones reveal">
+      <div><b>上万<small>名</small></b><span>恢复重建以来输送高校学子</span></div>
+      <div><b>228<small>人</small></b><span>2011年高考一本过线</span></div>
+      <div><b>800<small>人</small></b><span>2004年高考本科以上</span></div>
+      <div><b>5<small>人</small></b><span>2004年考入北大、人大、中科大</span></div>
+    </div>
+    <div class="honor-list reveal">
+      <h5>所获荣誉</h5>
+      <div class="grid">
+        <a class="row" href="#">
+          <div class="dt">2022<small>年</small></div>
+          <div class="tt">河南省五四红旗团委</div>
+          <div class="go">省级</div>
+        </a>
+        <a class="row" href="#">
+          <div class="dt">2009<small>年</small></div>
+          <div class="tt">生命教育基地</div>
+          <div class="go">省级</div>
+        </a>
+        <a class="row" href="#">
+          <div class="dt">2007<small>年</small></div>
+          <div class="tt">河南省教育系统先进集体</div>
+          <div class="go">省级</div>
+        </a>
+        <a class="row" href="#">
+          <div class="dt">2007<small>年</small></div>
+          <div class="tt">南阳市五一劳动奖状</div>
+          <div class="go">市级</div>
+        </a>
+        <a class="row" href="#">
+          <div class="dt">1998<small>年以来</small></div>
+          <div class="tt">河南省中学德育工作先进单位</div>
+          <div class="go">省级</div>
+        </a>
+        <a class="row" href="#">
+          <div class="dt">长期<small>保持</small></div>
+          <div class="tt">国家推行体育锻炼达标先进单位</div>
+          <div class="go">国家级</div>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -370,7 +402,7 @@ footer{background:#1c1a17;color:rgba(255,255,255,.72);padding:56px 0 0}
         <div class="f-links">
           <a href="#about">学校概况</a>
           <a href="#news">新闻动态</a>
-          <a href="#notice">通知公告</a>
+          <a href="#honor">办学成果</a>
           <a href="#campus">校园风貌</a>
         </div>
       </div>
